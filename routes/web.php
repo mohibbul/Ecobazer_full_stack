@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Backend\Category\CategoryController;
 use App\Http\Controllers\Backend\MyProfile\MyProfileController;
+use App\Http\Controllers\Backend\Product\ProductController;
 use App\Http\Controllers\Backend\RolePermission\RolePermissionController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
@@ -54,6 +55,13 @@ Route::prefix('category/')->name('category.')->group(function (){
     Route::get('/',[CategoryController::class,'index'])->name('index');
     Route::post('/',[CategoryController::class,'categoryStore'])->name('store');
     Route::get('/view',[CategoryController::class,'categoryView'])->name('view');
+    Route::get('/edit/{slug}',[CategoryController::class,'categoryEdit'])->name('edit');
+    Route::put('/update/{slug}',[CategoryController::class,'categoryUpdate'])->name('update');
+});
+    // products routes
+Route::prefix('product/')->name('product.')->group(function (){
+    Route::get('/',[ProductController::class,'index'])->name('index');
+    Route::post('/store',[ProductController::class,'productStore'])->name('store');
 });
 // FRONTEND ROUTES
 

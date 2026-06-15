@@ -194,7 +194,21 @@
               </ul>
             </li>
             @endcan
+             <li class="menu-item {{ Route::is('product.*') ? 'active open' : '' }}">
+              <a href="javascript:void(0);" class="menu-link menu-toggle">
+                <iconify-icon icon="fluent-mdl2:product" width="24" height="24"></iconify-icon> &nbsp; &nbsp;
+                <div data-i18n="Layouts">Products</div>
+              </a>
 
+              <ul class="menu-sub">
+                <li class="menu-item {{ Route::is('product.index') ? 'active' : '' }}">
+                  <a href="{{ route('product.index') }}" class="menu-link">
+                    <div data-i18n="Without menu">Create new product +</div>
+                  </a>
+                </li>
+
+              </ul>
+            </li>
 
 
           </ul>

@@ -18,7 +18,7 @@ input::placeholder{
    <div class="card-header">
      <div class="d-flex justify-content-between align-items-center">
         <p class="mb-0 pb-0">Categories</p>
-        <a style="display:flex; align-items:center;" href="" class="btn btn-primary btn-sm p-2"><iconify-icon icon="lets-icons:view" width="20" height="20"></iconify-icon> View All Categories</a>
+        <a style="display:flex; align-items:center;" href="{{ route('category.view') }}" class="btn btn-primary btn-sm p-2"><iconify-icon icon="lets-icons:view" width="20" height="20"></iconify-icon> View All Categories</a>
     </div>
    </div>
     <div class="card-body">
